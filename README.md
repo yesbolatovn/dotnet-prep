@@ -4,7 +4,7 @@ Theory questions, worked examples, and practice exercises with automatic checks.
 
 | Folder | What | How you practise |
 |---|---|---|
-| [theory/](theory/) | Questions with hidden answers, examples and steps, plus deep dives on [DI](theory/10-dependency-injection.md), [multithreading](theory/11-multithreading-parallel.md), [patterns](theory/12-design-patterns.md), [technologies](theory/13-technologies.md) | Answer aloud, then open (Markdown preview: `Cmd+Shift+V`) |
+| [theory/](theory/) | Questions with hidden answers, examples and steps, plus deep dives on [DI](theory/10-dependency-injection.md), [multithreading](theory/11-multithreading-parallel.md), [patterns](theory/12-design-patterns.md), [technologies](theory/13-technologies.md); start with the [C# basics](theory/00-csharp-basics.md) | Answer aloud, then open (Markdown preview: `Cmd+Shift+V`) |
 | [coding/](coding/PATTERNS.md) | 39 algorithm problems + 7 find-the-bug | `cd coding && dotnet run -- arrays` |
 | [api/](api/TASKS.md) | 3 ASP.NET Core tasks | `cd api && dotnet run -- test stores` |
 | [sql/](sql/README.md) | 28 queries | `cd sql && ./check.sh 01` |
@@ -20,7 +20,7 @@ Daily rhythm: **theory 90 min, coding 90 min, SQL 45 min, review 15 min.**
 
 | Day | Theory | Coding | SQL / API |
 |---|---|---|---|
-| 1 | [C# and types](theory/01-csharp.md) | `missing-integer two-sum contains-duplicate valid-anagram first-unique-char` + `square-sticks` | Q01-Q06 |
+| 1 | [C# basics](theory/00-csharp-basics.md) + [C# and types](theory/01-csharp.md) | `missing-integer two-sum contains-duplicate valid-anagram first-unique-char` + `square-sticks` | Q01-Q06 |
 | 2 | [OOP, SOLID](theory/02-oop-solid-patterns.md) + [patterns](theory/12-design-patterns.md) | `group-anagrams top-k-frequent product-except-self max-subarray best-time-stock` + rest of `bugfix` | Q07-Q12 |
 | 3 | [Async](theory/03-async-concurrency.md) + [multithreading](theory/11-multithreading-parallel.md) | `pointers` | API task 2 (`/values`) |
 | 4 | [Collections, LINQ](theory/04-collections-linq.md) (type the LINQ tasks) | `valid-parentheses min-stack daily-temperatures reverse-list merge-lists has-cycle` | Q13-Q19 |
